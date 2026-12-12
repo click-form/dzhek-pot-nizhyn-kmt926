@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="about_meta_title">Про заклад — Джек Пот</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-name">Джек Пот</a>
+      <nav class="site-nav" aria-hidden="true">
+        <ul class="nav-list">
+          <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+          <li><a href="about.html" class="active" data-i18n="nav_about">Про заклад</a></li>
+          <li><a href="services.html" data-i18n="nav_menu">Меню</a></li>
+          <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+        </ul>
+      <a class="reserve-nav" href="booking.html" data-booking-i18n="0">Забронювати столик</a></nav>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button>
+          <div class="lang-options" hidden>
+            <button data-lang="uk">Українська</button>
+            <button data-lang="ru">Русский</button>
+            <button data-lang="en">English</button>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Відкрити меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-nav" class="mobile-menu">
+      <div class="container">
+        <ul>
+          <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+          <li><a href="about.html" data-i18n="nav_about">Про заклад</a></li>
+          <li><a href="services.html" data-i18n="nav_menu">Меню</a></li>
+          <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="page-header">
+      <div class="container">
+        <h1 data-i18n="about_h1">Про кафе «Джек Пот»</h1>
+        <p class="page-subtitle" data-i18n="about_subtitle">Факти про діяльність, атмосферу та відгуки відвідувачів.</p>
+      </div>
+    </section>
+
+    <section class="editorial-article">
+      <div class="container article-container">
+        <div class="article-block">
+          <h2 data-i18n="about_p1_title">Концепція та формат</h2>
+          <p data-i18n="about_p1_text">«Джек Пот» функціонує як міське кафе, де відвідувачам пропонують обіди, вечері, напої та десерти. Заклад підходить як для індивідуального перебування за роботою чи відпочинком, так і для групових зустрічей. Графік роботи охоплює весь тиждень з ранку до опівночі.</p>
+        </div>
+
+        <div class="article-block">
+          <h2 data-i18n="about_p2_title">Відгуки гостей на Google Maps</h2>
+          <p data-i18n="about_p2_text">На основі 470 відгуків середня оцінка закладу складає 4.2 з 5. Гості у своїх відгуках найчастіше відзначають привітне обслуговування офіціантів, охайність приміщення та чистоту столиків. Деякі відвідувачі звертають увагу на те, що точне орієнтування за адресою може залежати від назви вулиці Гоголя.</p>
+        </div>
+
+        <div class="reviews-excerpt-section">
+          <h3 data-i18n="reviews_section_title">Цитати з відгуків Google Maps</h3>
+          <div class="reviews-grid">
+            <blockquote class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p data-i18n="review_1_text">«Дуже цікавий вибір страв, кожна страва по-своєму унікальна та смачна, як на кожен день, так і на банкет... Обслуговування офіціантами привітне, заклад охайний, столики чисті.»</p>
+              <footer data-i18n="review_source">Відгук з Google Maps</footer>
+            </blockquote>
+            <blockquote class="review-card">
+              <div class="review-stars">★★★★☆</div>
+              <p data-i18n="review_2_text">«К сожалению все разы что бывали еда не радовала, но атмосфера и обслуживание не плохое.»</p>
+              <footer data-i18n="review_source">Відгук з Google Maps</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p class="footer-brand">Джек Пот, площа Гоголя, 2а, Ніжин</p>
+      <p class="footer-rights" data-i18n="footer_rights">Усі права захищено.</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
