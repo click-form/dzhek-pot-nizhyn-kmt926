@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="contacts_meta_title">Контакти — Джек Пот</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-name">Джек Пот</a>
+      <nav class="site-nav" aria-hidden="true">
+        <ul class="nav-list">
+          <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+          <li><a href="about.html" data-i18n="nav_about">Про заклад</a></li>
+          <li><a href="services.html" data-i18n="nav_menu">Меню</a></li>
+          <li><a href="contacts.html" class="active" data-i18n="nav_contacts">Контакти</a></li>
+        </ul>
+      <a class="reserve-nav" href="booking.html" data-booking-i18n="0">Забронювати столик</a></nav>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button>
+          <div class="lang-options" hidden>
+            <button data-lang="uk">Українська</button>
+            <button data-lang="ru">Русский</button>
+            <button data-lang="en">English</button>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Відкрити меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-nav" class="mobile-menu">
+      <div class="container">
+        <ul>
+          <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+          <li><a href="about.html" data-i18n="nav_about">Про заклад</a></li>
+          <li><a href="services.html" data-i18n="nav_menu">Меню</a></li>
+          <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="page-header">
+      <div class="container">
+        <h1 data-i18n="contacts_h1">Контакти та графік роботи</h1>
+        <p class="page-subtitle" data-i18n="contacts_subtitle">Адреса, телефон та розклад роботи кафе у Ніжині.</p>
+      </div>
+    </section>
+
+    <section class="contacts-details-section">
+      <div class="container contacts-grid">
+        <div class="contacts-info">
+          <div class="contact-item">
+            <h3 data-i18n="label_address">Адреса</h3>
+            <p>площа Гоголя, 2а, Ніжин, Чернігівська область, Україна, 16601</p>
+            <p class="note-address" data-i18n="note_address">Примітка: деякі відвідувачі у відгуках зазначають вулицю Гоголя замість площі.</p>
+          </div>
+
+          <div class="contact-item">
+            <h3 data-i18n="label_phone">Телефон</h3>
+            <p><a href="tel:+380978081717">+380 97 808 1717</a></p>
+          </div>
+
+          <div class="contact-item">
+            <h3 data-i18n="label_hours">Графік роботи</h3>
+            <table class="hours-table">
+              <tr>
+                <td data-i18n="day_mon">Понеділок</td>
+                <td>10:00 – 00:00</td>
+              </tr>
+              <tr>
+                <td data-i18n="day_tue">Вівторок</td>
+                <td>10:00 – 00:00</td>
+              </tr>
+              <tr>
+                <td data-i18n="day_wed">Середа</td>
+                <td>10:00 – 00:00</td>
+              </tr>
+              <tr>
+                <td data-i18n="day_thu">Четвер</td>
+                <td>10:00 – 00:00</td>
+              </tr>
+              <tr>
+                <td data-i18n="day_fri">П'ятниця</td>
+                <td>10:00 – 00:00</td>
+              </tr>
+              <tr>
+                <td data-i18n="day_sat">Субота</td>
+                <td>10:00 – 00:00</td>
+              </tr>
+              <tr>
+                <td data-i18n="day_sun">Неділя</td>
+                <td>10:00 – 00:00</td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="contact-actions">
+            <a href="https://www.google.com/maps/search/?api=1&query=%D0%94%D0%B6%D0%B5%D0%BA%20%D0%9F%D0%BE%D1%82&query_place_id=ChIJa_du87WdKkERv3VAjAV_alA" target="_blank" rel="noopener noreferrer" class="btn-primary" data-i18n="btn_map">Відкрити Google Maps</a>
+          </div>
+        </div>
+
+        <div class="contacts-guide">
+          <h3 data-i18n="guide_title">Як перевірити інформацію</h3>
+          <p data-i18n="guide_text">Перед візитом рекомендуємо перевіряти актуальний графік та наявність вільних столиків за телефоном або безпосередньо через офіційну картку на Google Maps. Заклад забезпечує можливість попереднього бронювання.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p class="footer-brand">Джек Пот, площа Гоголя, 2а, Ніжин</p>
+      <p class="footer-rights" data-i18n="footer_rights">Усі права захищено.</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
